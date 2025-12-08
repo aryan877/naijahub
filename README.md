@@ -1,9 +1,6 @@
-# Tawa
+# Tàwá
 
-Tawa is a Nigerian online rental marketplace that connects **renters** with **listers** across the country.  
-Whether you need an item temporarily or want to rent out your own, Tawa makes the process easy, secure, and reliable.
-
----
+Tàwá is a Nigerian online marketplace platform that connects buyers and sellers across the country.
 
 ## Features
 
