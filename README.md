@@ -1,6 +1,6 @@
-# Naija Hub
+# Tàwá
 
-Naija Hub is a Nigerian online marketplace platform that connects buyers and sellers across the country.
+Tàwá is a Nigerian online marketplace platform that connects buyers and sellers across the country.
 
 ## Features
 
